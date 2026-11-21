@@ -1,5 +1,10 @@
 # Changelog picturesofthefuture.de
 
+## 21.11.2026 — IndexNow-Schlüsseldatei
+
+- `d21cc7535eb7c35b59bbe4409aab2510.txt` im Wurzelverzeichnis (Inhalt genau der Schlüssel, für Bing/IndexNow). Erstmeldung der Sitemap mit indexnow.sh (Ordner Meine Ablage).
+  Die Datei nicht löschen oder umbenennen, sonst lehnt IndexNow künftige Meldungen ab (403).
+
 ## 18.11.2026 — Akzent Orange, volle Textbreite, Startseite neu gegliedert, Werksbild
 
 - **Akzent** Magenta `#E04FD1` → Orange `#F4821F` (Token `--magenta` → `--akzent`), auch in `stats.html`,
