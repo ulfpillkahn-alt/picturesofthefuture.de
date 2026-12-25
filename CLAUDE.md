@@ -63,7 +63,7 @@ macOS lässt den Vorschau-Prozess nicht in den Drive-Ordner: Kopie in den Scratc
 (sessionStorage), globale Variable `window.POTF_ZAEHLER`. Keine Cookies, keine IPs.
 
 Kennungen (`data-track`):
-- Angebote: `cta-workshop`, `cta-agenten`, `cta-szenariofilme`, `cta-windkanal`
+- Angebote: `cta-workshop`, `cta-foresight-agent`, `cta-agenten`, `cta-szenariofilme`, `cta-windkanal`
 - Werkzeuge: `tool-squawk`, `tool-pot`, `tool-qot`, `tool-strategy-review`, `tool-technology-review`, `tool-agentic-foresight`, `tool-flipped-foresight`
 - Medien: `bild-s1` … `bild-s4`, `film-s1` … `film-s4` (Umschalter auf `/szenarien/`)
 - Über und Sonstiges: `about-pillkahn`, `about-publikationen`, `about-oekosystem`, `datenschutz`

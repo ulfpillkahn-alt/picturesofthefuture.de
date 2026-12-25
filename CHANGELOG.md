@@ -1,5 +1,10 @@
 # Changelog picturesofthefuture.de
 
+## 25.12.2026 — Flyer „Foresight-Agent“
+
+- Startseite: Flyer vor dem Aufruf, verlinkt auf `https://operation-zukunft.de/foresight-agent.html`
+  (Kennung `cta-foresight-agent`). Preis und Texte dort zuerst ändern, dann hier. Auftrag Prof, 25.12.2026.
+
 ## 21.11.2026 — IndexNow-Schlüsseldatei
 
 - `d21cc7535eb7c35b59bbe4409aab2510.txt` im Wurzelverzeichnis (Inhalt genau der Schlüssel, für Bing/IndexNow). Erstmeldung der Sitemap mit indexnow.sh (Ordner Meine Ablage).
