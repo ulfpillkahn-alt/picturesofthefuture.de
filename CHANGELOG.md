@@ -1,5 +1,10 @@
 # Changelog picturesofthefuture.de
 
+## 27.12.2026 — Flyer „Foresight-Agent“ nach oben
+
+- Startseite: Flyer steht jetzt direkt unter dem Einstieg (nach dem Filmstreifen, vor „Das Vorgehen“) statt nach
+  „Fragen und Antworten“. Inhalt unverändert. Auftrag Prof, 27.12.2026.
+
 ## 27.12.2026 — Flyer „Foresight-Agent“: Preis
 
 - Startseite: Preis im Flyer „ab 295 €“ → „ab 495 €“, wie auf `https://operation-zukunft.de/foresight-agent.html`.
