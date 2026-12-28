@@ -27,7 +27,7 @@ import sys
 
 BASIS = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = "https://picturesofthefuture.de"
-VERSION = "2026-11-18-2"          # Cache-Buster für CSS/JS — bei Änderungen hochzählen
+VERSION = "2026-12-28"          # Cache-Buster für CSS/JS — bei Änderungen hochzählen
 SITE_NAME = "Pictures of the Future"
 
 # ------------------------------------------------------------------ Kanon
@@ -79,11 +79,11 @@ SEITEN = [
      "title": "Trendradar am Beispiel: Makro- und Mikroradar",
      "desc": "Wie aus Signalen ein Trendradar wird: Themen nach Reife geordnet, Makro- und Mikroradar am fiktiven Fall der VISEON AG."},
     {"id": "szenariorahmen", "art": "station", "datei": "szenariorahmen/index.html", "pfad": "/szenariorahmen/",
-     "name": "Szenariorahmen", "erstellt": "2026-11-17", "geaendert": "2026-11-17",
+     "name": "Szenariorahmen", "erstellt": "2026-11-17", "geaendert": "2026-12-28",
      "title": "Szenariorahmen: Einflussmatrix und Szenariokreuz",
-     "desc": "Von den Einflussfaktoren zu zwei Schlüsselunsicherheiten: Einflussmatrix und Szenariokreuz am Beispiel, mit Achsenwahl durch den Menschen."},
+     "desc": "Von 162 Elementen über 69 Faktoren zu zwei Achsen und vier Szenarien: die Herleitung am Beispiel, mit Achsenwahl durch den Menschen."},
     {"id": "szenarien", "art": "station", "datei": "szenarien/index.html", "pfad": "/szenarien/",
-     "name": "Szenarien", "erstellt": "2026-11-17", "geaendert": "2026-11-17",
+     "name": "Szenarien", "erstellt": "2026-11-17", "geaendert": "2026-12-28",
      "title": "Vier Welten für die VISEON AG 2035",
      "desc": "Szenariotechnik am Beispiel: vier Welten für ein fiktives Optikunternehmen 2035, je als Szenariobild und als kurzer Szenariofilm."},
     {"id": "windkanal", "art": "station", "datei": "windkanal/index.html", "pfad": "/windkanal/",

@@ -1,5 +1,15 @@
 # Changelog picturesofthefuture.de
 
+## 28.12.2026 — Szenariorahmen: Herleitung mit konkreten Daten
+
+- `/szenariorahmen/`: Herleitung in vier Schritten (162 Elemente → 101 relevante → 69 Faktoren → 9 Schlüssel-
+  unsicherheiten → 2 Achsen → 4 Szenarien) mit allen 162 Elementen zum Aufklappen, Bewertungsmatrix 5 × 5 und
+  Szenariokreuz. Quelle: `viseon-vom-element-zum-szenario.pdf`, `VISEON_162-Elemente_Ueberblick.pdf` (Entwurfsstand).
+  Von Hand gesetzt (`<!-- herleitung -->`), nicht aus `grafiken.py`. Einflussmatrix vom November jetzt aufklappbar.
+- Startseite, `/szenariorahmen/`, `/szenarien/`: Werkzeug-Verweis auf `https://foresight-agent.com/` statt auf
+  picturesoftomorrow.com (Kennung `tool-foresight-agent` statt `tool-pot`). Quellenangaben der Läufe vom 17.11. bleiben.
+- `weiterleitungen.py`: `lastmod` je Seite. Auftrag Prof, 28.12.2026.
+
 ## 28.12.2026 — Flyer „Foresight-Agent“: Ziel
 
 - Startseite: Der Flyer verlinkt jetzt auf `https://foresight-agent.com/` statt auf

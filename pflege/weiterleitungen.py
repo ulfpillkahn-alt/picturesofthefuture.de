@@ -11,13 +11,14 @@ import os
 BASIS = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = "https://picturesofthefuture.de"
 LASTMOD = "2026-11-17"
+GEAENDERT = {"/": "2026-12-28", "/szenariorahmen/": "2026-12-28", "/szenarien/": "2026-12-28"}  # sonst LASTMOD
 SEITEN = ["/", "/scanning/", "/trendradar/", "/szenariorahmen/", "/szenarien/", "/windkanal/",
           "/strategie/", "/ueber/", "/datenschutz/"]
 ALT = {"phase1.html": "/scanning/", "phase2.html": "/trendradar/", "phase3.html": "/szenariorahmen/",
        "phase4.html": "/szenarien/", "phase5.html": "/strategie/"}
 
 z = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-z += [f"  <url><loc>{DOMAIN}{p}</loc><lastmod>{LASTMOD}</lastmod></url>" for p in SEITEN]
+z += [f"  <url><loc>{DOMAIN}{p}</loc><lastmod>{GEAENDERT.get(p, LASTMOD)}</lastmod></url>" for p in SEITEN]
 z.append("</urlset>")
 open(os.path.join(BASIS, "sitemap.xml"), "w", encoding="utf-8").write("\n".join(z) + "\n")
 

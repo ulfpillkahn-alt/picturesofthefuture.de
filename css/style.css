@@ -378,6 +378,54 @@ h4 { font: 500 .78rem/1.3 var(--f-mono); letter-spacing: .12em; text-transform: 
 .schritte-kurz b { display: block; font: 600 1.05rem/1.4 var(--f-titel); }
 .kreuz.klein .welt { min-height: 6rem; }
 
+/* Herleitung: Verdichtung, Anteile, Bewertungsmatrix 5 × 5 */
+.trichter { list-style: none; margin: 1.8rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr));
+  border: 1px solid var(--linie); background: var(--flaeche); }
+.trichter li { padding: 1.2rem .9rem; position: relative; }
+.trichter li + li { border-left: 1px solid var(--linie-2); }
+.trichter li + li::before { content: "→"; position: absolute; left: -.55em; top: 1.5rem; color: var(--akzent); line-height: 1; }
+.trichter b { display: block; font: 600 clamp(1.7rem, 3.6vw, 2.6rem)/1 var(--f-titel); }
+.trichter span { display: block; margin-top: .5rem; font-size: .88rem; line-height: 1.35; color: var(--text-2); }
+.anteile { list-style: none; margin: 0 0 1.8rem; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem 2rem; }
+.anteile li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .2rem 1rem; font-size: .95rem; }
+.balken { flex: 0 0 100%; height: 8px; background: var(--linie); }
+.balken i { display: block; height: 100%; background: var(--akzent); }
+.elemente .faktorliste { padding-bottom: 1rem; }
+.elemente h4 { margin-top: .6rem; }
+.fnr { display: inline-grid; place-items: center; width: 1.65rem; height: 1.65rem; border-radius: 50%; border: 1px solid var(--text-2);
+  font: 500 .72rem/1 var(--f-mono); color: var(--text); }
+.fnr.achse { background: var(--akzent); border-color: var(--akzent); color: var(--grund); }
+.elemente .faktorliste li, .faktorbildung td div { padding-left: 2.6rem; text-indent: -2.6rem; }
+.elemente .nr, .faktorbildung .nr { text-indent: 0; }
+.faktorbildung tbody th { padding-left: 2.25rem; text-indent: -2.25rem; }
+.faktorbildung .fnr { margin-right: .6rem; text-indent: 0; }
+.kreuz.klein .achse-y { gap: 1.2rem; }
+.bewertung { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.bewertung td { border: 1px solid var(--linie); height: 4.4rem; padding: .35rem; text-align: center; vertical-align: middle; }
+.bewertung tbody td { background: var(--flaeche); }
+.bewertung td.offen { background: var(--grund); border-color: var(--akzent); }
+.bewertung tfoot td { border: 0; height: auto; }
+.bewertung .skala { width: 1.8rem; }
+.bewertung th { padding: 0; font: 500 .74rem/1.8 var(--f-mono); color: var(--text-3); }
+.bewertung .fnr { margin: 1px; }
+.punkte { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 4px; max-width: 64px; }
+.punkte i { width: 7px; height: 7px; border-radius: 50%; background: var(--text-3); }
+.fnr-liste { list-style: none; margin: 0; padding: 0; }
+.fnr-liste li { display: grid; grid-template-columns: 1.65rem minmax(0, 1fr); gap: .7rem; padding: .25rem 0; align-items: center; }
+.bewertung-paar h4:first-child { margin-top: 0; }
+h4.ruhig { color: var(--text-2); }
+.welt h4 { font: 600 clamp(1.15rem, 2vw, 1.4rem)/1.12 var(--f-titel); letter-spacing: -.01em; text-transform: none; color: var(--text); margin: 0; }
+@media (max-width: 760px) {
+  .trichter { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .trichter li:nth-child(n+4) { border-top: 1px solid var(--linie-2); }
+  .trichter li:nth-child(4) { border-left: 0; }
+  .trichter li:nth-child(4)::before { display: none; }
+  .anteile { grid-template-columns: 1fr; }
+  .faktorbildung tbody th { padding-left: 2.25rem; width: auto; }
+  .faktorbildung td:last-child::before { content: "Entscheidet mit, "; }
+  .faktorbildung tr { grid-template-columns: 1fr; gap: .5rem; }
+}
+
 /* Weltdetail mit Umschalter */
 .weltdetail { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(1.5rem, 4vw, 3rem);
   align-items: start; padding-block: clamp(2.5rem, 5vw, 4rem); border-top: 1px solid var(--linie); margin-top: 2rem; }
